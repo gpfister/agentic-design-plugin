@@ -1,7 +1,7 @@
 [project]
 name = "agentic-design-plugin"
 version = "0.1.0"
-description = "Autonomous UI/UX design and design-to-code companion plugin with official PenPot MCP integration (@coding-design)."
+description = "Autonomous UI/UX design and design-to-code companion plugin with official PenPot and Sketch MCP integration (@coding-design)."
 readme = "README.md"
 license = "MIT"
 authors = [
